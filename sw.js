@@ -2,14 +2,21 @@
    Precachea el shell y los recursos de juego; cache-first para estáticos.
    La música se cachea la primera vez que se reproduce. */
 
-const VERSION = "animaminas-v7";
+const VERSION = "animaminas-v8";
 const CACHE = `${VERSION}`;
 
 const PRECARGA = [
   "./",
   "index.html",
   "manifest.webmanifest",
+  "css/tokens.css",
+  "css/fuentes.css",
   "css/estilos.css",
+  "assets/fuentes/alan-sans/latin-400-normal.woff2",
+  "assets/fuentes/alan-sans/latin-500-normal.woff2",
+  "assets/fuentes/alan-sans/latin-600-normal.woff2",
+  "assets/fuentes/alan-sans/latin-700-normal.woff2",
+  "assets/fuentes/alan-sans/latin-800-normal.woff2",
   "js/main.js",
   "js/config.js",
   "js/grid.js",

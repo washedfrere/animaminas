@@ -1,0 +1,119 @@
+:root {
+  color-scheme: dark;
+
+  /* Superficies y fondo */
+  --fondo: #1a0a24;
+  --fondo-2: #4b0c42;
+  --superficie: #2036a2;
+  --superficie-honda: #0b0420;
+  --superficie-hover: #32265f;
+  --superficie-alta: #37205a;
+  --superficie-alta-2: #0b113d;
+  --lienzo: #4c4834;
+  --fondo-brillo: #321c3f;
+  --barra-arriba: #1d3e30;
+  --barra-abajo: #0d0d31;
+
+  --degradado-fondo: radial-gradient(120% 90% at 50% 0%, var(--fondo-brillo) 0%, var(--fondo) 60%);
+  --degradado-superficie: linear-gradient(180deg, var(--superficie), var(--superficie-honda));
+  --degradado-panel: linear-gradient(180deg, var(--superficie-alta), var(--superficie-alta-2));
+  --degradado-barra: linear-gradient(180deg, var(--barra-arriba), var(--barra-abajo));
+
+  /* Bordes */
+  --borde: #240b28;
+  --borde-sutil: #12142b;
+  --borde-fuerte: color-mix(in srgb, var(--borde) 70%, var(--texto-suave));
+
+  /* Texto */
+  --texto: #e8f2f8;
+  --texto-suave: #c9c8e6;
+  --texto-deshabilitado: #40525e;
+  --texto-inverso: #0d1b24;
+  --texto-titulo: #ffffff;
+  --sombra-titulo: 0 3px 0 color-mix(in srgb, var(--fondo) 45%, black), 0 0 30px color-mix(in srgb, var(--acento) 45%, transparent);
+
+  /* Acentos con intención */
+  --acento: #7cc4e8;
+  --exito: #8fd36a;
+  --peligro: #9e1f36;
+  --aviso: #e8b84b;
+  --acento-hover: color-mix(in srgb, var(--acento) 80%, white);
+
+  /* Variantes de acción (derivadas de los acentos) */
+  --primario: #2a7a4f;
+  --primario-oscuro: #103c24;
+  --primario-borde: #004d20;
+  --primario-texto: #eafff3;
+  --peligro-fondo: #5d1d2f;
+  --peligro-borde: #841f37;
+  --peligro-texto: #ffb3c0;
+  --aviso-fondo: #7c5c04;
+  --aviso-borde: #d08d4e;
+  --aviso-texto: #fff0a8;
+
+  /* Tintes derivados (no inventar hex nuevos) */
+  --acento-tenue: color-mix(in srgb, var(--acento) 8%, transparent);
+  --exito-tenue: color-mix(in srgb, var(--exito) 12%, transparent);
+  --peligro-tenue: color-mix(in srgb, var(--peligro) 14%, transparent);
+  --aviso-tenue: color-mix(in srgb, var(--aviso) 12%, transparent);
+  --velo: color-mix(in srgb, var(--lienzo) 82%, transparent);
+
+  /* Tipografía */
+  --fuente: "Alan Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --fuente-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --peso-normal: 400;
+  --peso-medio: 500;
+  --peso-semi: 600;
+  --peso-fuerte: 700;
+  --peso-titular: 800;
+
+  --texto-display: clamp(2.4rem, 9vw, 4rem);
+  --texto-h1: 3rem;
+  --texto-h2: 2rem;
+  --texto-h3: 1.2rem;
+  --texto-cuerpo: 1rem;
+  --texto-sm: 0.9rem;
+  --texto-xs: 0.74rem;
+  --texto-2xs: 0.62rem;
+
+  --interlinea: 1.5;
+  --interlinea-titulo: 1.1;
+  --tracking-titulo: 0.04em;
+  --tracking-etiqueta: 0.12em;
+  --tracking-eyebrow: 0.16em;
+  --tracking-micro: 0.10em;
+
+  /* Espaciado (ritmo de 4 px) */
+  --esp-1: 4px;
+  --esp-2: 8px;
+  --esp-3: 12px;
+  --esp-4: 16px;
+  --esp-5: 20px;
+  --esp-6: 24px;
+  --esp-7: 32px;
+  --esp-8: 40px;
+  --esp-9: 48px;
+
+  /* Formas y elevación */
+  --radio-sm: 10px;
+  --radio: 11px;
+  --radio-lg: 18px;
+  --radio-pill: 999px;
+
+  --sombra-sm: 0 4px 12px rgba(0, 0, 0, 0.25);
+  --sombra: 0 5px 17px rgba(0, 0, 0, 0.45);
+  --sombra-lg: 0 18px 48px rgba(0, 0, 0, 0.55);
+  --foco: 0 0 0 2px var(--fondo), 0 0 0 4px var(--acento);
+
+  /* Movimiento */
+  --transicion-rapida: 120ms ease;
+  --transicion: 150ms ease;
+  --transicion-lenta: 200ms ease;
+
+  /* Layout */
+  --ancho-app: 1200px;
+  --alto-barra: 51px;
+  --toque-min: 44px;
+  --breakpoint: 430px;
+}

@@ -62,7 +62,10 @@ puntos = base(nivel) − segundos (solo niveles 3 y 4) − 100 × (intentos − 
 index.html            pantallas: inicio, juego y ranking
 manifest.webmanifest  instalación como app
 sw.js                 caché offline
-css/estilos.css
+css/
+  tokens.css   tokens de Alma Sutil
+  fuentes.css  @font-face de Alan Sans
+  estilos.css  componentes
 js/
   main.js    arranque, pantallas y ventana       grid.js    geometría y pulsación
   board.js   reglas del juego (puro)             render.js  dibujo en canvas
@@ -71,7 +74,7 @@ js/
   config.js  constantes y textos                 storage.js localStorage protegido
 data/
   levels.json  niveles generados: celdas con su centro, minas, cronómetro y ventana
-assets/        tableros por nivel (WebP), fichas, iconos y música
+assets/        tableros por nivel (WebP), fichas, iconos, fuentes y música
 ```
 
 El proyecto completo (fuentes, máscaras, herramientas y documentación) vive fuera de este
@@ -86,4 +89,10 @@ versión en caché. Pages redespliega solo en un minuto.
 
 ## Créditos
 
-Gráficos y música originales del autor del proyecto. Licencia MIT, ver `LICENSE`.
+Gráficos y música originales del autor del proyecto.
+
+Interfaz construida con el sistema visual **Alma Sutil**: tokens en `css/tokens.css` y tipografía
+**Alan Sans** autoalojada en `assets/fuentes/` (licencia OFL-1.1 en `assets/fuentes/OFL-1.1.txt`),
+sin peticiones a terceros.
+
+Licencia del proyecto: MIT, ver `LICENSE`.

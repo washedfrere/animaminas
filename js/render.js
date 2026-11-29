@@ -13,6 +13,10 @@
 import { CONFIG, RUTAS, FICHAS } from "./config.js";
 import { ESTADO, MARCAS } from "./board.js";
 
+// Alma Sutil: --lienzo (#4c4834) atenuado con --fondo (#1a0a24) al 45 %: #30262b.
+// El canvas no usa var(); se replica el valor calculado y se documenta.
+const COLOR_LIENZO = "#30262b";
+
 const NOMBRES_FICHAS = ["limpio", "marca", "seguro", "mina", "numero1", "numero2", "numero3",
   "numero4", "numero5", "numero6"];
 
@@ -202,6 +206,10 @@ export function crearRender(lienzo, caja, opciones = {}) {
     const anchoTablero = nivelActual.ancho * escala;
     const altoTablero = nivelActual.alto * escala;
 
+    // superficie de dibujo (Alma Sutil: --lienzo) dentro de la ventana
+    ctx.fillStyle = COLOR_LIENZO;
+    ctx.fillRect(ventana.x, ventana.y, ventana.ancho, ventana.alto);
+
     ctx.save();
     ctx.beginPath();
     ctx.rect(ventana.x, ventana.y, ventana.ancho, ventana.alto);
@@ -241,13 +249,15 @@ export function crearRender(lienzo, caja, opciones = {}) {
       ctx.lineTo(cx - w2 / 2, cy - h2);
       ctx.lineTo(cx + w2 / 2, cy - h2);
       ctx.closePath();
-      ctx.strokeStyle = "rgba(242,183,5,0.95)";
+      // Alma Sutil: --aviso (#e8b84b) para la selección de dibujo
+      ctx.strokeStyle = "#e8b84b";
       ctx.lineWidth = 3;
       ctx.stroke();
     }
 
     if (debug) {
-      ctx.strokeStyle = "rgba(255,0,0,0.8)";
+      // depuración: --peligro-texto (#ffb3c0)
+      ctx.strokeStyle = "rgba(255, 179, 192, 0.8)";
       ctx.lineWidth = 1;
       for (const c of partida.celdas) {
         const sx = ox + c.x * escala;
@@ -263,6 +273,7 @@ export function crearRender(lienzo, caja, opciones = {}) {
     ctx.restore();
 
     // marco de la ventana
+    // Alma Sutil: guía de dibujo, rgba(120, 170, 200, 0.35)
     ctx.strokeStyle = "rgba(120, 170, 200, 0.35)";
     ctx.lineWidth = 1;
     ctx.strokeRect(ventana.x + 0.5, ventana.y + 0.5, ventana.ancho - 1, ventana.alto - 1);
